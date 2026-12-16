@@ -1,7 +1,7 @@
 {
   "account": "12278068",
   "schemaVersion": 1,
-  "syncedAt": "2026-12-15T05:02:22.142976+00:00",
+  "syncedAt": "2026-12-16T03:42:50.958919+00:00",
   "trades": [
     {
       "action": "Deposit",
@@ -1090,6 +1090,76 @@
       "openTime": "12/11/2026 05:00",
       "pips": 14258.0,
       "profit": 9.98,
+      "swap": 0.0,
+      "symbol": "BTCUSD"
+    },
+    {
+      "action": "Buy",
+      "closeTime": "12/14/2026 18:49",
+      "commission": -3.22,
+      "openTime": "12/14/2026 07:43",
+      "pips": 22.3,
+      "profit": 60.2,
+      "swap": 0.0,
+      "symbol": "USDJPY"
+    },
+    {
+      "action": "Sell",
+      "closeTime": "12/14/2026 19:08",
+      "commission": -0.64,
+      "openTime": "12/14/2026 07:00",
+      "pips": 3469.0,
+      "profit": 311.57,
+      "swap": 0.0,
+      "symbol": "XAUUSD"
+    },
+    {
+      "action": "Sell",
+      "closeTime": "12/14/2026 21:41",
+      "commission": 0.0,
+      "openTime": "12/14/2026 10:26",
+      "pips": 30727.0,
+      "profit": 18.44,
+      "swap": 0.0,
+      "symbol": "BTCUSD"
+    },
+    {
+      "action": "Sell",
+      "closeTime": "12/15/2026 14:31",
+      "commission": -0.5,
+      "openTime": "12/15/2026 13:30",
+      "pips": -1159.0,
+      "profit": -81.63,
+      "swap": 0.0,
+      "symbol": "XAUUSD"
+    },
+    {
+      "action": "Buy",
+      "closeTime": "12/15/2026 15:58",
+      "commission": -0.64,
+      "openTime": "12/15/2026 07:00",
+      "pips": -2655.0,
+      "profit": -239.59,
+      "swap": 0.0,
+      "symbol": "XAUUSD"
+    },
+    {
+      "action": "Buy",
+      "closeTime": "12/15/2026 20:00",
+      "commission": -2.32,
+      "openTime": "12/15/2026 09:07",
+      "pips": -27.9,
+      "profit": -59.26,
+      "swap": 0.0,
+      "symbol": "USDJPY"
+    },
+    {
+      "action": "Sell",
+      "closeTime": "12/15/2026 20:01",
+      "commission": 0.0,
+      "openTime": "12/15/2026 06:02",
+      "pips": -18739.0,
+      "profit": -7.5,
       "swap": 0.0,
       "symbol": "BTCUSD"
     }
