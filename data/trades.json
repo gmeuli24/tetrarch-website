@@ -1,7 +1,7 @@
 {
   "account": "12278068",
   "schemaVersion": 1,
-  "syncedAt": "2026-12-17T15:03:14.328216+00:00",
+  "syncedAt": "2026-12-17T20:33:25.425616+00:00",
   "trades": [
     {
       "action": "Deposit",
@@ -1192,6 +1192,56 @@
       "profit": 38.38,
       "swap": 0.0,
       "symbol": "BTCUSD"
+    },
+    {
+      "action": "Sell",
+      "closeTime": "12/17/2026 15:05",
+      "commission": -0.22,
+      "openTime": "12/17/2026 04:12",
+      "pips": -806.0,
+      "profit": -24.4,
+      "swap": 0.0,
+      "symbol": "XAUUSD"
+    },
+    {
+      "action": "Sell",
+      "closeTime": "12/17/2026 18:41",
+      "commission": -0.28,
+      "openTime": "12/17/2026 16:05",
+      "pips": -1030.0,
+      "profit": -41.48,
+      "swap": 0.0,
+      "symbol": "XAUUSD"
+    },
+    {
+      "action": "Sell",
+      "closeTime": "12/17/2026 19:32",
+      "commission": -0.7,
+      "openTime": "12/17/2026 19:00",
+      "pips": -1558.0,
+      "profit": -156.5,
+      "swap": 0.0,
+      "symbol": "XAUUSD"
+    },
+    {
+      "action": "Buy",
+      "closeTime": "12/17/2026 20:00",
+      "commission": -0.64,
+      "openTime": "12/17/2026 08:35",
+      "pips": 2311.0,
+      "profit": 207.35,
+      "swap": 0.0,
+      "symbol": "XAUUSD"
+    },
+    {
+      "action": "Sell",
+      "closeTime": "12/17/2026 20:00",
+      "commission": -2.94,
+      "openTime": "12/17/2026 11:22",
+      "pips": 47.3,
+      "profit": 120.04,
+      "swap": 0.0,
+      "symbol": "USDJPY"
     }
   ]
 }
