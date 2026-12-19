@@ -6,7 +6,7 @@
     "accountId": 36462247,
     "balance": 12545.8,
     "currency": "USC",
-    "daily": 0.42,
+    "daily": 0.41,
     "demo": false,
     "drawdown": 8.76,
     "equity": 12545.8,
@@ -20,5 +20,5 @@
     "profitFactor": 1.4,
     "server": "Vantage Markets"
   },
-  "syncedAt": "2026-12-18T20:30:48.094112+00:00"
+  "syncedAt": "2026-12-19T05:06:58.680237+00:00"
 }
