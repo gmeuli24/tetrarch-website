@@ -9,10 +9,10 @@
     "daily": 0.34,
     "demo": false,
     "drawdown": 8.76,
-    "equity": 12318.77,
+    "equity": 12351.74,
     "firstTradeDate": "10/25/2026 00:00",
     "gain": 23.16,
-    "lastUpdateDate": "12/25/2026 03:53",
+    "lastUpdateDate": "12/25/2026 11:51",
     "monthly": 10.82,
     "name": "Tetrarch",
     "pips": 487522.7,
@@ -20,5 +20,5 @@
     "profitFactor": 1.32,
     "server": "Vantage Markets"
   },
-  "syncedAt": "2026-12-25T06:04:53.563897+00:00"
+  "syncedAt": "2026-12-25T15:42:29.560297+00:00"
 }
