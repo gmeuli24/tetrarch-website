@@ -2,23 +2,23 @@
   "account": "12278068",
   "schemaVersion": 1,
   "stats": {
-    "absGain": 23.19,
+    "absGain": 23.04,
     "accountId": 36462247,
-    "balance": 12318.77,
+    "balance": 12303.83,
     "currency": "USC",
     "daily": 0.34,
     "demo": false,
     "drawdown": 8.76,
-    "equity": 12351.74,
+    "equity": 12303.83,
     "firstTradeDate": "10/25/2026 00:00",
-    "gain": 23.16,
-    "lastUpdateDate": "12/25/2026 11:51",
-    "monthly": 10.82,
+    "gain": 23.01,
+    "lastUpdateDate": "12/25/2026 21:10",
+    "monthly": 10.55,
     "name": "Tetrarch",
-    "pips": 487522.7,
-    "profit": 2318.77,
+    "pips": 457627.7,
+    "profit": 2303.83,
     "profitFactor": 1.32,
     "server": "Vantage Markets"
   },
-  "syncedAt": "2026-12-25T15:42:29.560297+00:00"
+  "syncedAt": "2026-12-25T21:18:21.833429+00:00"
 }
