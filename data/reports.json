@@ -104,8 +104,21 @@
       "updatedAt": "2026-12-19T05:06:58.862263+00:00",
       "weekEnd": "2026-12-18",
       "weekStart": "2026-12-14"
+    },
+    {
+      "currency": "USC",
+      "netProfit": -241.97,
+      "periodLabel": "21/12/2026 – 25/12/2026",
+      "profitFactor": 0.71,
+      "returnPct": -1.93,
+      "startBalance": 12545.8,
+      "status": "published",
+      "tradeCount": 15,
+      "updatedAt": "2026-12-26T05:49:19.528533+00:00",
+      "weekEnd": "2026-12-25",
+      "weekStart": "2026-12-21"
     }
   ],
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T05:06:58.862386+00:00"
+  "updatedAt": "2026-12-26T05:49:19.528660+00:00"
 }
