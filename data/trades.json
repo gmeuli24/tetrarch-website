@@ -1,7 +1,7 @@
 {
   "account": "12278068",
   "schemaVersion": 1,
-  "syncedAt": "2026-12-29T12:29:01.186112+00:00",
+  "syncedAt": "2026-12-29T22:12:35.546666+00:00",
   "trades": [
     {
       "action": "Deposit",
@@ -1452,6 +1452,26 @@
       "profit": -56.33,
       "swap": 0.0,
       "symbol": "BTCUSD"
+    },
+    {
+      "action": "Buy",
+      "closeTime": "12/29/2026 12:34",
+      "commission": -0.64,
+      "openTime": "12/29/2026 07:59",
+      "pips": -2548.0,
+      "profit": -229.96,
+      "swap": 0.0,
+      "symbol": "XAUUSD"
+    },
+    {
+      "action": "Buy",
+      "closeTime": "12/29/2026 20:00",
+      "commission": -3.3,
+      "openTime": "12/29/2026 07:39",
+      "pips": -7.1,
+      "profit": -23.81,
+      "swap": 0.0,
+      "symbol": "USDJPY"
     }
   ]
 }
