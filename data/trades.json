@@ -1,7 +1,7 @@
 {
   "account": "12278068",
   "schemaVersion": 1,
-  "syncedAt": "2026-12-31T06:15:01.189287+00:00",
+  "syncedAt": "2026-12-31T16:23:16.891915+00:00",
   "trades": [
     {
       "action": "Deposit",
@@ -1530,6 +1530,16 @@
       "openTime": "12/31/2026 03:45",
       "pips": 3714.0,
       "profit": 222.42,
+      "swap": 0.0,
+      "symbol": "XAUUSD"
+    },
+    {
+      "action": "Buy",
+      "closeTime": "12/31/2026 12:14",
+      "commission": -0.56,
+      "openTime": "12/31/2026 11:15",
+      "pips": -903.0,
+      "profit": -72.8,
       "swap": 0.0,
       "symbol": "XAUUSD"
     }
